@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { getAreas, getSettings, getStats } from "@/lib/queries";
 import { Eyebrow, SectionHead, WhatsAppIcon, MailIcon } from "@/components/ui";
@@ -141,29 +142,70 @@ export default function AboutPage() {
         <div className="blueprint-grid pointer-events-none absolute inset-0 opacity-25" />
         <div className="site-container relative section-y">
           <Eyebrow variant="dark">Who we are</Eyebrow>
-          <h1 className="font-display mt-3 max-w-3xl text-[clamp(1.75rem,4vw,3.05rem)] uppercase leading-[1.12] tracking-[0.01em]">
-            Building Homes Across Islamabad &amp; Rawalpindi
-          </h1>
-          <p className="mt-5 max-w-3xl text-[clamp(0.95rem,1.6vw,1.0625rem)] leading-[1.65] text-white/85">
-            Expert Marketing &amp; Developers is a construction company delivering grey structure
-            to turnkey homes with BOQ-based planning, engineering supervision, milestone payments
-            and weekly progress reporting.
-          </p>
 
-          <div className="mt-8 grid max-w-[456px] grid-cols-2 gap-3">
-            {[
-              ["Projects", `${stats.projects}`],
-              ["Completed", `${stats.completed}`],
-              ["Areas", `${stats.areas}`],
-              ["Avg. rating", `${stats.avgRating}`],
-            ].map(([k, v]) => (
-              <div key={k} className="aspect-square rounded-[16px] border border-white/15 bg-white/[0.06] p-5 text-center">
-                <p className="font-display text-5xl leading-none text-gold tabular-nums">{v}</p>
-                <p className="font-label mt-3 text-[11px] uppercase tracking-[0.16em] text-white/70">
-                  {k}
-                </p>
-              </div>
-            ))}
+          <div className="mt-8 grid items-center gap-8 lg:grid-cols-[minmax(0,420px)_1fr]">
+            <div className="relative mx-auto w-full max-w-[420px]">
+              <Image
+                src="/images/ceo-muhammad-bilal-khan-v11.png"
+                alt="Raja Usman, CEO of Expert Marketing and Developers"
+                width={680}
+                height={680}
+                className="h-auto w-full object-contain"
+                priority
+              />
+            </div>
+            <div>
+              <h2 className="font-display text-[clamp(1.5rem,3vw,2.25rem)] uppercase leading-tight tracking-[0.01em] text-white">
+                Raja Usman
+              </h2>
+              <p className="font-label mt-2 text-[12px] uppercase tracking-[0.18em] text-gold">
+                CEO &ndash; Expert Marketing &amp; Developers
+              </p>
+              <blockquote className="mt-5 border-l-2 border-gold/60 pl-5 text-[clamp(1rem,1.8vw,1.25rem)] italic leading-[1.6] text-white/90">
+                &ldquo;I only deliver marketing and real estate strategies that I believe can drive
+                real growth and success for my clients.&rdquo;
+              </blockquote>
+              <p className="mt-5 max-w-3xl text-[15px] leading-[1.7] text-white/75">
+                Raja Usman is the beacon of Expert Marketing &amp; Developers. With a strong
+                background in strategic real estate investment and dynamic digital marketing, he
+                leads the company toward innovative property solutions and high-performing marketing
+                strategies. Dedicated to excellence and client trust, Raja Usman focuses on driving
+                sustainable growth, modern development, and aligning the company&rsquo;s vision with
+                long-term success.
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-16 grid items-center gap-8 lg:grid-cols-[minmax(0,420px)_1fr]">
+            <div className="relative mx-auto w-full max-w-[420px]">
+              <Image
+                src="/images/ceo-muhammad-bilal-khan-2-original.png"
+                alt="Muhammad Bilal Khan, CEO of Builders and Developers"
+                width={680}
+                height={680}
+                className="h-auto w-full object-contain"
+              />
+            </div>
+            <div>
+              <h2 className="font-display text-[clamp(1.5rem,3vw,2.25rem)] uppercase leading-tight tracking-[0.01em] text-white">
+                Muhammad Bilal Khan
+              </h2>
+              <p className="font-label mt-2 text-[12px] uppercase tracking-[0.18em] text-gold">
+                CEO &ndash; Builders and Developers
+              </p>
+              <blockquote className="mt-5 border-l-2 border-gold/60 pl-5 text-[clamp(1rem,1.8vw,1.25rem)] italic leading-[1.6] text-white/90">
+                &ldquo;I only build and develop projects that I believe deliver real value,
+                quality, and a secure future for my clients.&rdquo;
+              </blockquote>
+              <p className="mt-5 max-w-3xl text-[15px] leading-[1.7] text-white/75">
+                Muhammad Bilal Khan is the beacon of Builders and Developers. With a strong
+                background in strategic real estate investment and modern construction management,
+                he leads the company toward innovative property solutions and top-tier development
+                standards. Dedicated to excellence and client trust, Muhammad Bilal Khan focuses on
+                driving sustainable growth, high-quality development, and aligning the
+                company&rsquo;s vision with long-term success.
+              </p>
+            </div>
           </div>
         </div>
 

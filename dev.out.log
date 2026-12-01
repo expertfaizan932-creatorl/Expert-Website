@@ -1,0 +1,14 @@
+
+> tryino-homes-clone@0.1.0 dev
+> next dev
+
+▲ Next.js 16.3.8 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.1.21:3000
+✓ Ready in 17.6s
+✓ Running next.config.ts took 919ms
+
+ GET / 200 in 9.0s (next.js: 3.3s, application-code: 5.7s)
+ GET / 200 in 3.2s (next.js: 69ms, application-code: 3.2s)
+ GET / 200 in 4.8s (next.js: 671ms, application-code: 4.1s)
+ GET / 200 in 1908ms (next.js: 43ms, application-code: 1865ms)
